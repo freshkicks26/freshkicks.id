@@ -109,10 +109,17 @@ http://localhost:8000/admin.html
 
 ## Dokumentasi Proyek
 
-| File | Keterangan |
+| Dokumentasi | Keterangan / Link |
 |---|---|
-| SRS_FreshKicks_Kelompok2.pdf | Dokumen spesifikasi kebutuhan perangkat lunak |
-| Kelompok2_Diagram_FreshKicks.drawio | Diagram perancangan sistem |
+| Dokumen SRS | `SRS_FreshKicks_Kelompok2.pdf` |
+| Diagram Sistem | `Kelompok2_Diagram_FreshKicks.drawio` |
+| UI Design FreshKicks | [Lihat UI Design di Figma](https://www.figma.com/design/oY8Xnbu6TE6PXTe7FqmTMn/FreshKicks_UIUX) |
+| Wireframe FreshKicks | [Lihat Wireframe di Figma](https://www.figma.com/design/oY8Xnbu6TE6PXTe7FqmTMn/FreshKicks_UIUX) |
+| Dokumentasi Google Drive | [Buka Folder Google Drive](https://drive.google.com/drive/folders/1SKCUiIBYbQfxKruNkf4lVDr5Ents7Ulk?usp=sharing) |
+
+Seluruh dokumen pendukung, file proyek, dan dokumentasi FreshKicks.id dapat diakses melalui Google Drive berikut:
+
+**[Google Drive — Dokumentasi FreshKicks.id](https://drive.google.com/drive/folders/1SKCUiIBYbQfxKruNkf4lVDr5Ents7Ulk?usp=sharing)**
 
 ## Keamanan
 
